@@ -5,6 +5,7 @@
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <behaviors/runtime-sensor-rotate.dtsi>
 #include <behaviors.dtsi>
+#include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 #include <dt-bindings/zmk/rgb.h>
@@ -121,7 +122,7 @@
             bindings = <
 &kp TAB    &kp Q     &kp W        &kp E          &kp R         &kp T                             &kp UP                &kp Y  &kp U         &kp I          &kp O        &kp P         &kp DELETE
 &kp LCTRL  &HRL 4 A  &HRM LALT S  &HRM LSHIFT D  &HRM LCTRL F  &kp G                   &kp LEFT  &kp ENTER  &kp RIGHT  &kp H  &HRM LCTRL J  &HRM LSHIFT K  &HRM LALT L  &HRL 5 SLASH  &kp BACKSPACE
-&kp LGUI   &kp Z     &kp X        &kp C          &kp V         &kp B      &kp SPACE              &kp DOWN              &kp N  &kp M         &kp COMMA      &kp DOT      &kp ENTER     &kp RGUI
+&kp LGUI   &kp Z     &kp X        &kp C          &kp V         &kp B      &kp SPACE              &mo 7                 &kp N  &kp M         &kp COMMA      &kp DOT      &kp ENTER     &kp RGUI
                                   &lt 6 ESCAPE   &sk RSHIFT    &lt 1 TAB                                               &sl 2  &kp SPACE     &kp ESCAPE
             >;
 
@@ -194,6 +195,15 @@
 &trans  &trans  &kp LEFT  &kp DOWN  &swap   &trans            &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans    &trans    &trans  &trans  &trans            &trans          &trans  &trans  &trans  &trans  &trans  &trans
                           &trans    &trans  &trans                                    &trans  &trans  &trans
+            >;
+        };
+
+        bluetooth {
+            bindings = <
+&none  &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2   &bt BT_SEL 3    &bt BT_SEL 4                   &none         &none  &none  &none  &none  &none  &none
+&none  &bt BT_DISC 0  &bt BT_DISC 1  &bt BT_DISC 2  &bt BT_DISC 3   &bt BT_DISC 4           &none  &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none          &none          &bt BT_CLR     &bt BT_CLR_ALL  &none          &none           &none         &none  &none  &none  &none  &none  &none
+                                     &none          &none           &none                                        &none  &none  &none
             >;
         };
 
