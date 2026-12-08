@@ -51,6 +51,13 @@
             #sensor-binding-cells = <0>;
             tap-ms = <0>;
         };
+
+        swapper: swapper {
+            compatible = "zmk,behavior-tri-state";
+            #binding-cells = <0>;
+            bindings = <&kt LALT>, <&kp TAB>, <&kt LALT>;
+            ignored-key-positions = <3 15 16>;
+        };
     };
 
     rgb_encoder: rgb_encoder {
