@@ -100,6 +100,15 @@
         tap-ms = <100>;
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        paste {
+            bindings = <&kp LC(V)>;
+            key-positions = <17 32>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
