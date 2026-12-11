@@ -106,6 +106,13 @@
         paste {
             bindings = <&kp LC(V)>;
             key-positions = <17 32>;
+            layers = <0>;
+        };
+
+        hangul {
+            bindings = <&kp RALT>;
+            key-positions = <24 25>;
+            layers = <0>;
         };
     };
 
@@ -166,7 +173,7 @@
 &bootloader  &trans  &kp HOME        &kp UP_ARROW    &kp END          &kp PAGE_UP                      &trans          &kp PRINTSCREEN  &kp CAPSLOCK  &trans     &trans    &trans  &trans
 &trans       &trans  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp PAGE_DOWN            &trans  &trans  &trans  &kp SCROLLLOCK   &kp LCTRL     &kp LSHFT  &kp LALT  &trans  &trans
 &trans       &trans  &kp K_MENU      &kp BACKSPACE   &kp DELETE       &kp INSERT     &trans            &trans          &kp PAUSE_BREAK  &kp RCTRL     &kp RSHFT  &kp RALT  &trans  &trans
-                                     &trans          &trans           &trans                                           &trans           &trans        &trans
+                                     &kp ESC         &kp ENTER        &kp TAB                                          &trans           &trans        &trans
             >;
 
             sensor-bindings = <&rsr_vol>, <&rsr_trans>;
@@ -178,7 +185,7 @@
 &trans  &trans  &trans    &trans     &kp CAPSLOCK  &kp PRINTSCREEN                    &trans          &kp PAGE_UP    &kp HOME        &kp UP_ARROW    &kp END          &trans  &bootloader
 &trans  &trans  &kp LALT  &kp LSHFT  &kp LCTRL     &kp SCROLLLOCK             &trans  &trans  &trans  &kp PAGE_DOWN  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans
 &trans  &trans  &kp RALT  &kp RSHFT  &kp RCTRL     &kp PAUSE_BREAK  &trans            &trans          &kp INSERT     &kp DELETE      &kp BACKSPACE   &kp K_MENU       &trans  &trans
-                          &trans     &trans        &trans                                             &trans         &trans          &trans
+                          &trans     &trans        &trans                                             &kp TAB        &kp ENTER       &kp ESC
             >;
 
             sensor-bindings = <&rsr_vol>, <&rsr_trans>;
